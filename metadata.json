@@ -1,0 +1,6 @@
+{
+  "name": "Online Learning Platform",
+  "description": "A comprehensive online learning platform with student, teacher, and admin dashboards, courses, quizzes, assignments, certificates, and video streaming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
